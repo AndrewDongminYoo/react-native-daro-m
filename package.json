@@ -110,6 +110,7 @@
     "qs": "^6.17.1",
     "@jest/reporters@npm:30.5.2/glob": "^14.0.6",
     "@typescript-eslint/typescript-estree@npm:8.72.1/minimatch": "^11.0.8",
+    "babel-plugin-istanbul@npm:6.1.1/test-exclude": "^7.0.2",
     "jest-config@npm:30.5.2/glob": "^14.0.6",
     "jest-runtime@npm:30.5.2/glob": "^14.0.6",
     "react-native-builder-bob@npm:0.41.0/glob": "^14.0.6",
