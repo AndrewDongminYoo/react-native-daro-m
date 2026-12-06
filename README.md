@@ -120,7 +120,6 @@ Run `python3 -B .trunk/configs/tests/test_trufflehog_to_sarif.py` for the 17 off
 The reader limits source context to 1 MiB plus a sentinel byte and eight cached files; that does not establish a universal RSS bound or filesystem timeout.
 TruffleHog does not verify candidate credentials with providers.
 The official CLI's bundled help/setting strings and generated lock checksums have narrowly scoped secret-scanner exceptions; the lock remains covered by OSV.
-`osv-scanner.toml` records the unresolved `deepmerge` development-tool advisory, whose risk is retained rather than declared unreachable.
 The obsolete `image-size` exceptions were removed after that package disappeared from the resolved graph.
 Native builds, devices, advertising-service integration and publishing require their own verification and are not implied by the JavaScript gates.
 

@@ -162,5 +162,5 @@ It requests at most 1 MiB plus a sentinel byte per file and retains eight cached
 Provider verification and scanner updates are disabled during scanning, and scanner input errors fail the gate.
 Only the integrity-verified CLI's bundled help/setting strings and generated Yarn archive checksums are excluded from TruffleHog; dependency vulnerability coverage remains active.
 OSV 2.7.0 cannot extract the CocoaPods lock, so only that scanner skips that target; its independent offline secret scan is clean.
-The Ruby lock is scanned separately, and unresolved `deepmerge` risk is explicit in root `osv-scanner.toml`.
+The Ruby lock is scanned separately.
 Native builds, example rendering, actual ad delivery, device behavior and package publishing remain unverified by these gates.
