@@ -74,11 +74,11 @@
     "@types/jest": "^30.0.0",
     "@types/react": "~19.2.18",
     "@types/tinycolor2": "^1.4.6",
-    "@typescript-eslint/eslint-plugin": "^8.74.0",
-    "@typescript-eslint/parser": "^8.74.0",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "del-cli": "^8.0.1",
     "eslint": "^10.13.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
     "espree": "^11.2.0",
     "jest": "^30.5.2",
@@ -86,7 +86,7 @@
     "react": "19.2.3",
     "react-native": "0.86.2",
     "react-native-builder-bob": "^0.43.2",
-    "turbo": "^2.11.10",
+    "turbo": "^2.11.14",
     "typescript": "~6.0.3"
   },
   "peerDependencies": {
