@@ -127,7 +127,7 @@ jobs:
         if: steps.compare.outputs.new_release == 'true' && steps.existing.outputs.number != ''
         env:
           NUMBER: ${{ steps.existing.outputs.number }}
-        run: echo "Existing tracking issue #${NUMBER} is open; nothing to do."
+        run: 'echo "Existing tracking issue #${NUMBER} is open; nothing to do."'
 
       - name: Up to date
         if: steps.compare.outputs.new_release == 'false'
