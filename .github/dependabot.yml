@@ -60,6 +60,11 @@ updates:
       - dependency-name: '@babel/*'
         update-types:
           - version-update:semver-major
+      # @react-native/eslint-config bundles typescript-eslint without TypeScript 7 support (#55).
+      # update-types limits this to version updates; security updates still open.
+      - dependency-name: typescript
+        update-types:
+          - version-update:semver-major
     groups:
       npm-minor-patch:
         patterns:
